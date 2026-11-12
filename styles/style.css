@@ -1,0 +1,80 @@
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    min-height: 100%;
+    background: #ffffff;
+}
+
+body {
+    font-family: 'Instrument Sans', sans-serif;
+}
+
+.LandingPage {
+    width: 100%;
+    min-height: 100vh;
+    background: #ffffff;
+    padding: 36px 24px 0;
+}
+
+.Header {
+    width: min(100%, 793px);
+    margin: 0 auto;
+    min-height: 75px;
+    padding: 0 17px;
+    background: rgba(0, 255, 212, 0.2);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.HeaderNav {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 19px;
+    flex-wrap: wrap;
+}
+
+.NavItem {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 45px;
+    color: #000000;
+    text-decoration: none;
+    font-size: 35px;
+    font-weight: 700;
+    line-height: 1;
+    text-align: center;
+}
+
+.NavItem.home { width: 113px; }
+.NavItem.about { width: 140px; }
+.NavItem.work { width: 140px; }
+.NavItem.experience { width: 234px; }
+.NavItem.cv { width: 56px; }
+
+@media (max-width: 760px) {
+    .Header {
+        padding: 14px 16px;
+    }
+
+    .HeaderNav {
+        gap: 10px 14px;
+    }
+
+    .NavItem {
+        font-size: 22px;
+    }
+
+    .NavItem.home { width: auto; }
+    .NavItem.about { width: auto; }
+    .NavItem.work { width: auto; }
+    .NavItem.experience { width: auto; }
+    .NavItem.cv { width: auto; }
+}
