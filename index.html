@@ -15,21 +15,28 @@
 
     <body>
         <div data-layer="Landing Page" class="LandingPage">
-            <header class="Header" data-layer="Header">
-                <nav class="HeaderNav" aria-label="Main navigation">
-                    <a href="#" class="NavItem home" data-layer="HOME">HOME</a>
-                    <a href="#" class="NavItem about" data-layer="ABOUT">ABOUT</a>
-                    <a href="#" class="NavItem work" data-layer="WORK">WORK</a>
-                    <a href="#" class="NavItem experience" data-layer="EXPERIENCE">EXPERIENCE</a>
-                    <a href="#" class="NavItem cv" data-layer="CV">CV</a>
-                </nav>
-            </header>
+            <div class="TopBar">
+                <header class="Header" data-layer="Header">
+                    <nav class="HeaderNav" aria-label="Main navigation">
+                        <a href="#" class="NavItem home" data-layer="HOME">HOME</a>
+                        <a href="#" class="NavItem about" data-layer="ABOUT">ABOUT</a>
+                        <a href="#" class="NavItem work" data-layer="WORK">WORK</a>
+                        <a href="#" class="NavItem experience" data-layer="EXPERIENCE">EXPERIENCE</a>
+                        <a href="#" class="NavItem cv" data-layer="CV">CV</a>
+                    </nav>
+                </header>
+            
+                <section class="Marquee" data-layer="Marquee">
+                    <div id="marquee-track" class="MarqueeTrack"></div>
+                </section>
+            </div>
 
             <section class="Slideshow" data-layer="Slideshow">
                 <img id="slideshow-image" class="SlideshowImage"
             </section>
         </div>
         <script src="scripts/slideshow.js"></script>
+        <script src="scripts/marquee.js"></script>
     </body>
     
 </html>

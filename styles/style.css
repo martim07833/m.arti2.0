@@ -23,11 +23,51 @@ body {
     width: 100%;
     min-height: 100vh;
     background: var(--color-background);
-    padding: 36px 24px 0;
+    padding: 0 24px;
+}
+
+.TopBar{
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    padding: 36px 0 16px;
+    background: var(--color-background);
+}
+
+.Marquee{
+    width: min(100%, 800px);
+    margin: 16px auto 0;
+    overflow: hidden;
+    border-radius: 20px;
+    
+}
+
+.MarqueeTRack{
+    display: flex;
+    width: max-content;
+    animation: marquee 15s linear infinite;
+}
+
+.MarqueeImage{
+    width: 200px;
+    height: 200px;
+    margin-right: 16px;
+    flex-shrink: 0;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+@keyframes marquee-scroll{
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
 }
 
 .Header {
-    width: min(100%, 793px);
+    width: min(100%, 800px);
     margin: 0 auto;
     min-height: 75px;
     padding: 0 17px;
