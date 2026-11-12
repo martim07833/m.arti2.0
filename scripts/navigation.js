@@ -31,11 +31,9 @@ document.addEventListener("DOMContentLoaded", () => {
         if (target) scrollToSection(target);
     });
 
-    const initialSection = document.querySelector(location.hash || "#home");
-    if (initialSection) {
-        if (!location.hash) history.replaceState(null, "", "#home");
-        scrollToSection(initialSection);
-    }
+    if (!location.hash) history.replaceState(null, "", "#home");
+    const initialSection = document.querySelector(location.hash);
+    if (initialSection) scrollToSection(initialSection);
 
     const observerOptions = {
         root: snapContainer,

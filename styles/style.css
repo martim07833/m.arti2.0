@@ -23,9 +23,15 @@ body {
 .LandingPage {
     width: 100%;
     background: var(--color-background);
-    min-height: 100vh;
+    height: 100vh;
+    height: 100dvh;
+    min-height: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     scroll-snap-align: start;
-    padding: 300px 16px 32px;
+    padding: 300px 16px 16px;
 }
 
 .TopBar{
@@ -168,10 +174,11 @@ body {
 }
 
 .Slideshow {
-    width: min(500px, 42vh, calc(100vw - 32px));
+    width: min(500px, 34vh, max(0px, calc(100dvh - 540px)), calc(100vw - 32px));
     aspect-ratio: 1;
     height: auto;
-    margin: 20px auto;
+    flex: 0 0 auto;
+    margin: 0 auto 12px;
     overflow: hidden;
 }
 
@@ -208,7 +215,79 @@ body {
 .Name {
     width: 100%;
     max-width: 800px;
-    margin: auto;
+    flex: 0 0 auto;
+    margin: 0 auto;
     text-align: center;
+}
+
+@media (max-height: 800px), (max-width: 760px) {
+    .TopBar {
+        padding: 16px 0 8px;
+    }
+
+    .Marquee {
+        margin-top: 8px;
+    }
+
+    .MarqueeImage {
+        width: 80px;
+        height: 80px;
+        margin-right: 32px;
+    }
+
+    .LandingPage {
+        padding-top: 200px;
+    }
+
+    .Slideshow {
+        width: min(500px, 34vh, max(0px, calc(100dvh - 490px)), calc(100vw - 32px));
+    }
+
+    .NameSubtitle,
+    .smallmessage {
+        font-size: 16px;
+    }
+}
+
+@media (max-height: 520px) {
+    .TopBar {
+        padding: 8px 0 4px;
+    }
+
+    .Marquee {
+        margin-top: 4px;
+    }
+
+    .MarqueeImage {
+        width: 48px;
+        height: 48px;
+        margin-right: 20px;
+    }
+
+    .LandingPage {
+        padding: 140px 16px 8px;
+    }
+
+    .Slideshow {
+        width: min(500px, 28vh, max(0px, calc(100dvh - 360px)), calc(100vw - 32px));
+    }
+
+    .NameText {
+        font-size: 1.75rem;
+    }
+
+    .NameSubtitle,
+    .smallmessage {
+        font-size: 14px;
+    }
+
+    .smallmessage {
+        min-height: 0;
+        padding: 4px 12px;
+    }
+
+    .smallmessage-text {
+        min-height: 0;
+    }
 }
 
