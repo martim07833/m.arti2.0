@@ -17,11 +17,11 @@
         <div class="TopBar">
                 <header class="Header" data-layer="Header">
                     <nav class="HeaderNav" aria-label="Main navigation">
-                        <a href="#" class="NavItem home" data-layer="HOME">HOME</a>
-                        <a href="#" class="NavItem about" data-layer="ABOUT">ABOUT</a>
-                        <a href="#" class="NavItem work" data-layer="WORK">WORK</a>
-                        <a href="#" class="NavItem experience" data-layer="EXPERIENCE">EXPERIENCE</a>
-                        <a href="#" class="NavItem cv" data-layer="CV">CV</a>
+                        <a href="#home" class="NavItem home active" data-layer="HOME">HOME</a>
+                        <a href="#about" class="NavItem about" data-layer="ABOUT">ABOUT</a>
+                        <a href="#work" class="NavItem work" data-layer="WORK">WORK</a>
+                        <a href="#experience" class="NavItem experience" data-layer="EXPERIENCE">EXPERIENCE</a>
+                        <a href="#cv" class="NavItem cv" data-layer="CV">CV</a>
                     </nav>
                 </header>
             
@@ -30,27 +30,49 @@
                 </section>
         </div>
 
-        <div data-layer="Landing Page" class="LandingPage">
+        <main class="SnapContainer">
 
-            <section class="Slideshow" data-layer="Slideshow">
-                <img id="slideshow-image" class="SlideshowImage" src="components/pictures/cego.png" alt="Slideshow Image">
+            <section id="home" data-layer="Landing Page" class="LandingPage">
+
+                <section class="Slideshow" data-layer="Slideshow">
+                    <img id="slideshow-image" class="SlideshowImage" src="components/pictures/cego.png" alt="Slideshow Image">
+                </section>
+
+                <div class="Name" data-layer="Name">
+                    <h1 class="NameText">Martim Cadilhe</h1>
+                    <h3 class="NameSubtitle">Informatics & Computing Engineer <br>
+                        Specializing in Frontend Architecture and Design Systems
+                    </h3>
+                </div>
+                <div class="smallmessage" data-layer="smallmessage">
+                    <p class="smallmessage-text">code gives a system life, but its design is what gives it a soul.
+                        I not only like to build things that work flawlessly I also like making them impossible to ignore.
+                    </p>
+                </div>
             </section>
 
-            <div class="Name" data-layer="Name">
-                <h1 class="NameText">Martim Cadilhe</h1>
-                <h3 class="NameSubtitle">Informatics & Computing Engineer <br>
-                    Specializing in Frontend Architecture and Design Systems 
-                </h3>
-            </div>
-            <div class="smallmessage" data-layer="smallmessage">
-                <p class="smallmessage-text">code gives a system life, but its design is what gives it a soul.
-                    I not only like to build things that work flawlessly I also like making them impossible to ignore.
-                </p>
-            </div>
-        </div>
+            <section id="about" class="PageSection">
+                <h2>About</h2>
+            </section>
+
+            <section id="work" class="PageSection">
+                <h2>Work</h2>
+            </section>
+
+            <section id="experience" class="PageSection">
+                <h2>Experience</h2>
+            </section>
+
+            <section id="cv" class="PageSection">
+                <h2>CV</h2>
+            </section>
+
+        </main>
+
         <script src="scripts/slideshow.js"></script>
         <script src="scripts/marquee.js"></script>
         <script src="scripts/typewriter.js"></script>
+        <script src="scripts/navigation.js"></script>
     </body>
     
 </html>

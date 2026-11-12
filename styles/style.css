@@ -12,6 +12,7 @@
 html, body {
     margin: 0;
     min-height: 100%;
+    overflow: hidden;
     background: var(--color-background);
 }
 
@@ -22,16 +23,46 @@ body {
 .LandingPage {
     width: 100%;
     background: var(--color-background);
-    min-height: 5vh;
+    min-height: 100vh;
+    scroll-snap-align: start;
+    padding: 300px 16px 32px;
 }
 
 .TopBar{
-    position: sticky;
+    position: fixed;
     top: 0;
+    left: 0;
+    width: 100%;
     z-index: 10;
     padding: 36px 0 16px;
     background: transparent;
     pointer-events: none;
+}
+
+.SnapContainer{
+    height: 100vh;
+    height: 100dvh;
+    overflow-y: scroll;
+    scroll-snap-type: y mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    scroll-padding-top: 0;
+}
+
+.SnapContainer::-webkit-scrollbar {
+    display: none;
+}
+
+.PageSection{
+    height: 100vh;
+    height: 100dvh;
+    width: 100%;
+    scroll-snap-align: start;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-top: 260px;
 }
 
 .Marquee{
@@ -103,6 +134,11 @@ body {
     font-weight: 700;
     line-height: 1;
     text-align: center;
+    transition: color 0.25s ease;
+}
+
+.NavItem.active {
+    color: var(--color-background);
 }
 
 .NavItem.home { width: 113px; }
@@ -132,9 +168,10 @@ body {
 }
 
 .Slideshow {
-    width: 500px;
-    height: 500px;
-    margin: 40px auto;
+    width: min(500px, 42vh, calc(100vw - 32px));
+    aspect-ratio: 1;
+    height: auto;
+    margin: 20px auto;
     overflow: hidden;
 }
 
