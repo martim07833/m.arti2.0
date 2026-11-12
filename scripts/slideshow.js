@@ -1,15 +1,12 @@
 const pictures = [
-    "components/pictures/cocos.png",
-    "components/pictures/cozy.png",
-    "components/pictures/maineu1.png",
-    "components/pictures/mean.png",
+    "components/pictures/cego.png",
+    "components/pictures/gatxinho.png",
+    "components/pictures/kitty.png",
     "components/pictures/mijao.png",
-    "components/pictures/orange-beach.png",
-    "components/pictures/pink-beach.png",
-    "components/pictures/pink-plant.png",
+    "components/pictures/moggers.png",
+    "components/pictures/oferenda.png",
     "components/pictures/recrutas.png",
-    "components/pictures/sushi.png",
-    "components/pictures/webcam.png"
+    "components/pictures/sushi.png"
 ];
 
 const image = document.getElementById("slideshow-image");
@@ -22,4 +19,4 @@ pictures.forEach(src => {
 setInterval(() => {
     current = (current + 1)%pictures.length;
     image.src = pictures[current];
-}, 400);
+}, 250);
