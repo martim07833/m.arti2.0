@@ -6,7 +6,8 @@ const marqueeLinks = [
     { src: "components/logos/Linkedin.png", url: "https://www.linkedin.com/in/martimcadilhe/" },
     { src: "components/logos/Pinterest.png", url: "https://pt.pinterest.com/martimroquecadilhe/" },
     { src: "components/logos/Spotify.png", url: "https://open.spotify.com/user/martimroquecadilhe" },
-    { src: "components/logos/Twitter.png", url: "https://x.com/CadilheMartim" }
+    { src: "components/logos/Twitter.png", url: "https://x.com/CadilheMartim" },
+    { src: "components/logos/Logo.png", url: "https://martimsrc.com" }
 ];
 
 const track = document.getElementById("marquee-track");
@@ -31,4 +32,4 @@ for (let copy = 0; copy < 3; copy++) {
     });
 }
 
-track.style.animationDuration = (marqueeLinks.length * 5) + "s";
+track.style.animationDuration = (marqueeLinks.length * 10) + "s";
