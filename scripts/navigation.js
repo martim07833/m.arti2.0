@@ -2,6 +2,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const sections = document.querySelectorAll(".SnapContainer > section[id]");
     const navItems = document.querySelectorAll(".NavItem");
     const snapContainer = document.querySelector(".SnapContainer");
+    history.scrollRestoration = "manual";
 
     const scrollToSection = (section) => {
         snapContainer.style.scrollBehavior = "auto";
@@ -29,6 +30,12 @@ document.addEventListener("DOMContentLoaded", () => {
         const target = document.querySelector(location.hash || "#home");
         if (target) scrollToSection(target);
     });
+
+    const initialSection = document.querySelector(location.hash || "#home");
+    if (initialSection) {
+        if (!location.hash) history.replaceState(null, "", "#home");
+        scrollToSection(initialSection);
+    }
 
     const observerOptions = {
         root: snapContainer,
