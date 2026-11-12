@@ -85,3 +85,17 @@ body {
     .NavItem.experience { width: auto; }
     .NavItem.cv { width: auto; }
 }
+
+.Slideshow {
+    width: 500px;
+    height: 500px;
+    margin: 40px auto;
+    overflow: hidden;
+}
+
+.SlideshowImage {
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display: block;
+}
