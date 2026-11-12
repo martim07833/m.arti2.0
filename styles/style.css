@@ -24,7 +24,7 @@ body {
     margin: 0 auto;
     min-height: 75px;
     padding: 0 17px;
-    background: rgba(0, 255, 212, 0.2);
+    background: #3DCCC4;
     border-radius: 20px;
     display: flex;
     align-items: center;
