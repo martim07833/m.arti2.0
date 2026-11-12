@@ -23,7 +23,6 @@ body {
     width: 100%;
     min-height: 100vh;
     background: var(--color-background);
-    padding: 0 24px;
 }
 
 .TopBar{
@@ -31,30 +30,36 @@ body {
     top: 0;
     z-index: 10;
     padding: 36px 0 16px;
-    background: var(--color-background);
+    background: transparent;
+    pointer-events: none;
 }
 
 .Marquee{
-    width: min(100%, 800px);
+    width: 100%;
     margin: 16px auto 0;
     overflow: hidden;
-    border-radius: 20px;
-    
+    background: transparent;
 }
 
-.MarqueeTRack{
+.MarqueeTrack{
     display: flex;
+    align-items: center;
     width: max-content;
-    animation: marquee 15s linear infinite;
+    animation: marquee-scroll 15s linear infinite;
 }
 
 .MarqueeImage{
     width: 200px;
     height: 200px;
-    margin-right: 16px;
+    margin-right: 40px;
     flex-shrink: 0;
-    object-fit: cover;
-    border-radius: 12px;
+    object-fit: contain;
+    background: transparent;
+}
+
+.Header,
+.MarqueeLink{
+    pointer-events: auto;
 }
 
 @keyframes marquee-scroll{
@@ -127,8 +132,8 @@ body {
 }
 
 .Slideshow {
-    width: 500px;
-    height: 500px;
+    width: 600px;
+    height: 600px;
     margin: 40px auto;
     overflow: hidden;
 }
