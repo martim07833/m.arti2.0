@@ -5,6 +5,7 @@
     align-content: center;
     justify-items: center;
     gap: 20px;
+    padding-top: 100px;
     padding-left: 16px;
     padding-right: 16px;
     position: relative;
@@ -47,7 +48,7 @@
 
 .popup-image-window.animate-in{
     opacity: 1;
-    transform: scale(1) translateZ(0);
+    transform: scale(1.5) translateZ(0);
 }
 
 .popup-header{
