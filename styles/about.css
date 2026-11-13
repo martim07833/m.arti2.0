@@ -1,11 +1,11 @@
-#about.PageSection {
+#about.PageSection { /* overrides*/
     display: grid;
     grid-template-columns: 1fr minmax(auto, 800px) 1fr;
     grid-template-rows: auto auto;
     align-content: center;
     justify-items: center;
     gap: 20px;
-    padding-top: 50px;
+    padding-top: 0px;
     padding-left: 16px;
     padding-right: 16px;
     position: relative;

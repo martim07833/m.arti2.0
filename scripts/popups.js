@@ -24,28 +24,28 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const popupData = [
         // left side popups
-        { src: pictureSources[0], title: "arvore.png", top: "-240px", left: "-380px", width: "255px", height: "220px", delay: 80 },
-        { src: pictureSources[1], title: "catedral.png", top: "-150px", left: "-250px", width: "230px", height: "205px", delay: 220 },
-        { src: pictureSources[2], title: "donostia.png", top: "-50px", left: "-400px", width: "275px", height: "235px", delay: 380 },
-        { src: pictureSources[3], title: "e-girls.png", top: "70px", left: "-270px", width: "245px", height: "255px", delay: 540 },
-        { src: pictureSources[4], title: "acores.png", top: "160px", left: "-390px", width: "265px", height: "220px", delay: 700 },
-        { src: pictureSources[5], title: "finn.png", top: "-200px", left: "-140px", width: "195px", height: "180px", delay: 860 },
-        { src: pictureSources[6], title: "guimaraes.png", top: "210px", left: "-170px", width: "220px", height: "200px", delay: 1020 },
+        { src: pictureSources[0], title: "arvore.png", top: "-255px", left: "-380px", width: "255px", height: "220px", delay: 80 },
+        { src: pictureSources[1], title: "catedral.png", top: "-165px", left: "-250px", width: "230px", height: "205px", delay: 220 },
+        { src: pictureSources[2], title: "donostia.png", top: "-65px", left: "-400px", width: "275px", height: "235px", delay: 380 },
+        { src: pictureSources[3], title: "e-girls.png", top: "85px", left: "-270px", width: "245px", height: "255px", delay: 540 },
+        { src: pictureSources[4], title: "acores.png", top: "175px", left: "-390px", width: "265px", height: "220px", delay: 700 },
+        { src: pictureSources[5], title: "finn.png", top: "-215px", left: "-140px", width: "195px", height: "180px", delay: 860 },
+        { src: pictureSources[6], title: "guimaraes.png", top: "225px", left: "-170px", width: "220px", height: "200px", delay: 1020 },
 
         // right side popups
-        { src: pictureSources[7], title: "granizado.png", top: "-230px", right: "-370px", width: "260px", height: "225px", delay: 150 },
-        { src: pictureSources[8], title: "miazu.png", top: "-140px", right: "-240px", width: "235px", height: "210px", delay: 300 },
-        { src: pictureSources[9], title: "mia&lady.png", top: "-30px", right: "-395px", width: "275px", height: "240px", delay: 460 },
-        { src: pictureSources[10], title: "porto1.png", top: "85px", right: "-265px", width: "250px", height: "235px", delay: 620 },
-        { src: pictureSources[11], title: "porto2.png", top: "175px", right: "-380px", width: "265px", height: "225px", delay: 780 },
-        { src: pictureSources[12], title: "tree.png", top: "-190px", right: "-135px", width: "200px", height: "185px", delay: 940 },
-        { src: pictureSources[13], title: "vegetacao.png", top: "200px", right: "-165px", width: "225px", height: "200px", delay: 1100 },
-        { src: pictureSources[14], title: "Açores", top: "-260px", left: "-320px", width: "220px", height: "190px", delay: 1240 },
+        { src: pictureSources[7], title: "granizado.png", top: "-245px", right: "-370px", width: "260px", height: "225px", delay: 150 },
+        { src: pictureSources[8], title: "miazu.png", top: "-155px", right: "-240px", width: "235px", height: "210px", delay: 300 },
+        { src: pictureSources[9], title: "mia&lady.png", top: "-45px", right: "-395px", width: "275px", height: "240px", delay: 460 },
+        { src: pictureSources[10], title: "porto1.png", top: "100px", right: "-265px", width: "250px", height: "235px", delay: 620 },
+        { src: pictureSources[11], title: "porto2.png", top: "190px", right: "-380px", width: "265px", height: "225px", delay: 780 },
+        { src: pictureSources[12], title: "tree.png", top: "-205px", right: "-135px", width: "200px", height: "185px", delay: 940 },
+        { src: pictureSources[13], title: "vegetacao.png", top: "215px", right: "-165px", width: "225px", height: "200px", delay: 1100 },
+        { src: pictureSources[14], title: "Açores", top: "-275px", left: "-320px", width: "220px", height: "190px", delay: 1240 },
         //{ src: pictureSources[15], title: "medrawn.png", top: "-15px", left: "-410px", width: "210px", height: "190px", delay: 1380 },
-        { src: pictureSources[16], title: "panquecas.png", top: "220px", left: "-320px", width: "220px", height: "190px", delay: 1520 },
-        { src: pictureSources[17], title: "serenata.png", top: "-260px", right: "-320px", width: "220px", height: "190px", delay: 1310 },
-        { src: pictureSources[18], title: "spin.gif", top: "-15px", right: "-410px", width: "210px", height: "190px", delay: 1450 },
-        { src: pictureSources[19], title: "sugois.png", top: "220px", right: "-320px", width: "220px", height: "190px", delay: 1590 }
+        { src: pictureSources[16], title: "panquecas.png", top: "235px", left: "-320px", width: "220px", height: "190px", delay: 1520 },
+        { src: pictureSources[17], title: "serenata.png", top: "-275px", right: "-320px", width: "220px", height: "190px", delay: 1310 },
+        { src: pictureSources[18], title: "spin.gif", top: "-30px", right: "-410px", width: "210px", height: "190px", delay: 1450 },
+        { src: pictureSources[19], title: "sugois.png", top: "235px", right: "-320px", width: "220px", height: "190px", delay: 1590 }
     ];
 
     const container = document.querySelector(".about-popups-container");
