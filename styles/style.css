@@ -255,6 +255,9 @@ body {
     height: auto;
     flex: 0 0 auto;
     margin: 0 auto 12px;
+    background: var(--color-background);
+    border-radius: 8px;
+    box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.18);
     overflow: hidden;
 }
 
