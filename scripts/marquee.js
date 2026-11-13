@@ -1,13 +1,13 @@
 const marqueeLinks = [
-    { src: "components/logos/drawn/Arena_Drawn.png", url: "https://www.are.na/martim-cadilhe" },
-    { src: "components/logos/drawn/Github_Drawn.png", url: "https://github.com/martim07833" },
-    { src: "components/logos/drawn/Gmail_Drawn.png", url: "mailto:martimroquecadilhe@gmail.com" },
-    { src: "components/logos/drawn/Insta_Drawn.png", url: "https://www.instagram.com/martimsrc/" },
-    { src: "components/logos/drawn/Linkedin_Drawn.png", url: "https://www.linkedin.com/in/martimcadilhe/" },
-    { src: "components/logos/drawn/Pinterest_Drawn.png", url: "https://pt.pinterest.com/martimroquecadilhe/" },
-    { src: "components/logos/drawn/Spotify_Drawn.png", url: "https://open.spotify.com/user/martimroquecadilhe" },
-    { src: "components/logos/drawn/Twitter_Drawn.png", url: "https://x.com/CadilheMartim" },
-    { src: "components/logos/drawn/Marti_Drawn.png", url: "https://martimsrc.com" }
+    { label: "Are.na", src: "components/logos/drawn/Arena_Drawn.png", url: "https://www.are.na/martim-cadilhe" },
+    { label: "GitHub", src: "components/logos/drawn/Github_Drawn.png", url: "https://github.com/martim07833" },
+    { label: "Email", src: "components/logos/drawn/Gmail_Drawn.png", url: "mailto:martimroquecadilhe@gmail.com" },
+    { label: "Instagram", src: "components/logos/drawn/Insta_Drawn.png", url: "https://www.instagram.com/martimsrc/" },
+    { label: "LinkedIn", src: "components/logos/drawn/Linkedin_Drawn.png", url: "https://www.linkedin.com/in/martimcadilhe/" },
+    { label: "Pinterest", src: "components/logos/drawn/Pinterest_Drawn.png", url: "https://pt.pinterest.com/martimroquecadilhe/" },
+    { label: "Spotify", src: "components/logos/drawn/Spotify_Drawn.png", url: "https://open.spotify.com/user/martimroquecadilhe" },
+    { label: "X", src: "components/logos/drawn/Twitter_Drawn.png", url: "https://x.com/CadilheMartim" },
+    { label: "m.arti (portfolio)", src: "components/logos/drawn/Marti_Drawn.png", url: "https://martimsrc.com" }
 ];
 
 const track = document.getElementById("marquee-track");
@@ -21,13 +21,24 @@ for (let copy = 0; copy < 3; copy++) {
         link.target = "_blank";
         link.rel = "noopener noreferrer";
         link.className = "MarqueeLink";
+        link.setAttribute("aria-label", item.label);
+
+        const icon = document.createElement("span");
+        icon.className = "MarqueeIcon";
 
         const img = document.createElement("img");
         img.src = item.src;
         img.alt = "";
         img.className = "MarqueeImage";
 
-        link.appendChild(img);
+        const tooltip = document.createElement("span");
+        tooltip.className = "custom-tooltip marquee-tooltip";
+        tooltip.textContent = item.label;
+        tooltip.setAttribute("aria-hidden", "true");
+
+        icon.appendChild(img);
+        icon.appendChild(tooltip);
+        link.appendChild(icon);
         track.appendChild(link);
     });
 }

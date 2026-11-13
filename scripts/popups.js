@@ -40,7 +40,7 @@ document.addEventListener("DOMContentLoaded", () => {
         { src: pictureSources[11], title: "porto2.png", top: "190px", right: "-380px", width: "265px", height: "225px", delay: 780 },
         { src: pictureSources[12], title: "tree.png", top: "-205px", right: "-185px", width: "200px", height: "185px", delay: 940 },
         { src: pictureSources[13], title: "vegetacao.png", top: "215px", right: "-165px", width: "225px", height: "200px", delay: 1100 },
-        { src: pictureSources[14], title: "Açores", top: "-275px", left: "-320px", width: "220px", height: "190px", delay: 1240 },
+        { src: pictureSources[14], title: "acores2.png", top: "-275px", left: "-320px", width: "220px", height: "190px", delay: 1240 },
         //{ src: pictureSources[15], title: "medrawn.png", top: "-15px", left: "-410px", width: "210px", height: "190px", delay: 1380 },
         { src: pictureSources[16], title: "panquecas.png", top: "235px", left: "-320px", width: "220px", height: "190px", delay: 1520 },
         { src: pictureSources[17], title: "serenata.png", top: "-275px", right: "-320px", width: "220px", height: "190px", delay: 1310 },

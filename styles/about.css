@@ -65,37 +65,16 @@
 }
 
 .map-tooltip {
-    position: absolute;
     top: 50%;
     left: calc(100% + 8px);
     transform: translate(-6px, -50%) scale(0.95);
-
-    background: var(--color-secondary);
-    color: var(--color-background);
-    border: 2px solid var(--color-primary);
-    font-family: var(--font-family);
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 0.3px;
-    white-space: nowrap;
-    padding: 6px 10px;
-    border-radius: 8px;
-    box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.18);
-
-    opacity: 0;
-    pointer-events: none;
-    transition: opacity 0.2s ease, transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
 
 .map-tooltip::before {
-    content: "";
-    position: absolute;
     top: 50%;
     right: 100%;
     transform: translateY(-50%);
-    border-width: 5px;
-    border-style: solid;
     border-color: transparent var(--color-primary) transparent transparent;
 }
 
