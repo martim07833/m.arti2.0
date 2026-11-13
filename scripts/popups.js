@@ -14,6 +14,12 @@ document.addEventListener("DOMContentLoaded", () => {
         "components/pictures/about/porto2.png",
         "components/pictures/about/tree.png",
         "components/pictures/about/vegetacao.png",
+        "components/pictures/about/acores.png",
+        "components/pictures/about/medrawn.png",
+        "components/pictures/about/panquecas.png",
+        "components/pictures/about/serenata.png",
+        "components/pictures/about/spin.gif",
+        "components/pictures/about/sugois.png",
     ];
 
     const popupData = [
@@ -33,7 +39,13 @@ document.addEventListener("DOMContentLoaded", () => {
         { src: pictureSources[10], title: "porto1.png", top: "85px", right: "-265px", width: "250px", height: "235px", delay: 620 },
         { src: pictureSources[11], title: "porto2.png", top: "175px", right: "-380px", width: "265px", height: "225px", delay: 780 },
         { src: pictureSources[12], title: "tree.png", top: "-190px", right: "-135px", width: "200px", height: "185px", delay: 940 },
-        { src: pictureSources[13], title: "vegetacao.png", top: "200px", right: "-165px", width: "225px", height: "200px", delay: 1100 }
+        { src: pictureSources[13], title: "vegetacao.png", top: "200px", right: "-165px", width: "225px", height: "200px", delay: 1100 },
+        { src: pictureSources[14], title: "Açores", top: "-260px", left: "-320px", width: "220px", height: "190px", delay: 1240 },
+        //{ src: pictureSources[15], title: "medrawn.png", top: "-15px", left: "-410px", width: "210px", height: "190px", delay: 1380 },
+        { src: pictureSources[16], title: "panquecas.png", top: "220px", left: "-320px", width: "220px", height: "190px", delay: 1520 },
+        { src: pictureSources[17], title: "serenata.png", top: "-260px", right: "-320px", width: "220px", height: "190px", delay: 1310 },
+        { src: pictureSources[18], title: "spin.gif", top: "-15px", right: "-410px", width: "210px", height: "190px", delay: 1450 },
+        { src: pictureSources[19], title: "sugois.png", top: "220px", right: "-320px", width: "220px", height: "190px", delay: 1590 }
     ];
 
     const container = document.querySelector(".about-popups-container");
