@@ -1,99 +1,124 @@
-#about.PageSection{ /*overrided*/
+#about.PageSection {
     display: grid;
     grid-template-columns: 1fr minmax(auto, 800px) 1fr;
     grid-template-rows: auto auto;
     align-content: center;
     justify-items: center;
     gap: 20px;
-    padding-top: 100px;
+    padding-top: 50px;
     padding-left: 16px;
     padding-right: 16px;
     position: relative;
 }
 
-#about h2{
+#about h2 {
     grid-column: 1 / -1;
     margin-bottom: 20px;
 }
 
-
-#about .about-text{
+#about .about-text {
     grid-column: 2;
     text-align: center;
-    z-index:2;
+    z-index: 2;
+    pointer-events: none; /* Allows dragging popups smoothly even if moved near text */
 }
 
-#about .about-popups-container{
+#about .about-popups-container {
     grid-column: 2;
     width: 100%;
     height: 0;
     position: relative;
-    z-index: 1;
+    z-index: 3; /* Sits above text when dragged across the center */
 }
 
-.popup-image-window{
+.popup-image-window {
     position: absolute;
     background: var(--color-background);
-    border: 2px solid var(--color-primary);
-    box-shadow: 4px 4px 0px var(--color-primary);
+    border: 2px solid var(--color-secondary);
+    border-radius: 8px;
     overflow: hidden;
     display: flex;
     flex-direction: column;
 
     opacity: 0;
-    transform: scale(0.5) translateZ(0);
-    transition: opacity 0.3s ease-out, transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    transform: scale(0.6) translateZ(0);
+    transition: opacity 0.25s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
     will-change: transform, opacity;
 }
 
-.popup-image-window.animate-in{
+.popup-image-window.animate-in {
     opacity: 1;
-    transform: scale(1.5) translateZ(0);
+    transform: scale(1) translateZ(0);
 }
 
-.popup-header{
-    height:24px;
+/* Disable transition lag while actively dragging */
+.popup-image-window.is-dragging {
+    transition: none !important;
+}
+
+.popup-image-window.is-closing {
+    opacity: 0;
+    transform: scale(0.85) translateY(-10px) translateZ(0);
+}
+
+.popup-header {
+    height: 30px;
     background: var(--color-primary);
     border-bottom: 2px solid var(--color-secondary);
     width: 100%;
     display: flex;
     align-items: center;
-    justify-content: flex-end;
-    padding: 0 6px;
+    justify-content: space-between;
+    padding: 0 10px;
     flex-shrink: 0;
+    user-select: none;
 }
 
+.popup-title {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--color-secondary);
+    letter-spacing: 0.5px;
+    text-transform: lowercase;
+    font-family: var(--font-family);
+}
 
-.popup-close-icon{
-    width: 14px;
-    height: 14px;
-    border: 1px solid var(--color-secondary);
-    background: #dddddd;
+.popup-close-icon {
+    width: 16px;
+    height: 16px;
+    background: var(--color-background);
+    border: 1.5px solid var(--color-secondary);
+    border-radius: 3px;
     display: flex;
     align-items: center;
     justify-content: center;
     font-size: 10px;
-    font-weight: bold;
+    font-weight: 700;
     color: var(--color-secondary);
     line-height: 1;
-    cursor: pointer;
+    transition: background 0.15s ease, color 0.15s ease;
 }
 
-.popup-image-content{
+.popup-close-icon:hover {
+    background: var(--color-secondary);
+    color: var(--color-background);
+}
+
+.popup-image-content {
     width: 100%;
-    height: calc(100% - 24px);
+    height: calc(100% - 30px);
     display: block;
     object-fit: cover;
+    pointer-events: none; /* Prevents native browser image-ghost dragging */
 }
 
 @media (max-width: 760px) {
-    #about.PageSection{
+    #about.PageSection {
         grid-template-columns: 1fr;
         gap: 10px;
     }
 
-    #about .about-popups-container{
-        display:none;
+    #about .about-popups-container {
+        display: none;
     }
 }
-
