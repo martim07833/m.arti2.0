@@ -249,12 +249,37 @@ body {
 }
 
 .Slideshow {
+    position: relative;
     width: min(500px, 34vh, max(0px, calc(100dvh - 540px)), calc(100vw - 32px));
     aspect-ratio: 1;
     height: auto;
     flex: 0 0 auto;
     margin: 0 auto 12px;
     overflow: hidden;
+}
+
+.Slideshow:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 4px;
+}
+
+.slideshow-tooltip {
+    top: 12px;
+    left: 50%;
+    transform: translate(-50%, -6px) scale(0.95);
+}
+
+.slideshow-tooltip::before {
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border-color: var(--color-primary) transparent transparent transparent;
+}
+
+.Slideshow:hover .slideshow-tooltip,
+.Slideshow:focus-visible .slideshow-tooltip {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
 }
 
 .SlideshowImage {
