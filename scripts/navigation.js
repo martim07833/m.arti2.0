@@ -4,15 +4,24 @@ document.addEventListener("DOMContentLoaded", () => {
     const snapContainer = document.querySelector(".SnapContainer");
     history.scrollRestoration = "manual";
 
+    const setActiveSection = (section) => {
+        const currentHash = `#${section.id}`;
+        navItems.forEach((link) => {
+            link.classList.toggle("active", link.getAttribute("href") === currentHash);
+        });
+
+        if (location.hash !== currentHash) {
+            history.replaceState(null, "", currentHash);
+        }
+    };
+
     const scrollToSection = (section) => {
         snapContainer.style.scrollBehavior = "auto";
         snapContainer.style.scrollSnapType = "none";
         snapContainer.scrollTop = section.offsetTop;
         snapContainer.style.scrollBehavior = "";
         snapContainer.style.scrollSnapType = "";
-        navItems.forEach((link) => {
-            link.classList.toggle("active", link.getAttribute("href") === `#${section.id}`);
-        });
+        setActiveSection(section);
     };
 
     navItems.forEach((link) => {
@@ -35,6 +44,16 @@ document.addEventListener("DOMContentLoaded", () => {
     const initialSection = document.querySelector(location.hash);
     if (initialSection) scrollToSection(initialSection);
 
+    snapContainer.addEventListener("scroll", () => {
+        const viewportCenter = snapContainer.getBoundingClientRect().top + snapContainer.clientHeight / 2;
+        const currentSection = Array.from(sections).find((section) => {
+            const bounds = section.getBoundingClientRect();
+            return bounds.top <= viewportCenter && bounds.bottom > viewportCenter;
+        });
+
+        if (currentSection) setActiveSection(currentSection);
+    }, { passive: true });
+
     const observerOptions = {
         root: snapContainer,
         threshold: 0.6 
@@ -43,14 +62,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const sectionObserver = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
             if (entry.isIntersecting) {
-                const currentId = entry.target.getAttribute("id");
-
-                navItems.forEach((link) => {
-                    link.classList.remove("active");
-                    if (link.getAttribute("href") === `#${currentId}`) {
-                        link.classList.add("active");
-                    }
-                });
+                setActiveSection(entry.target);
             }
         });
     }, observerOptions);
