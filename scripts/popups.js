@@ -29,7 +29,7 @@ document.addEventListener("DOMContentLoaded", () => {
         { src: pictureSources[2], title: "donostia.png", top: "-65px", left: "-400px", width: "275px", height: "235px", delay: 380 },
         { src: pictureSources[3], title: "e-girls.png", top: "85px", left: "-270px", width: "245px", height: "255px", delay: 540 },
         { src: pictureSources[4], title: "acores.png", top: "175px", left: "-390px", width: "265px", height: "220px", delay: 700 },
-        { src: pictureSources[5], title: "finn.png", top: "-215px", left: "-140px", width: "195px", height: "180px", delay: 860 },
+        { src: pictureSources[5], title: "finn.png", top: "-215px", left: "-190px", width: "195px", height: "180px", delay: 860 },
         { src: pictureSources[6], title: "guimaraes.png", top: "225px", left: "-170px", width: "220px", height: "200px", delay: 1020 },
 
         // right side popups
@@ -38,7 +38,7 @@ document.addEventListener("DOMContentLoaded", () => {
         { src: pictureSources[9], title: "mia&lady.png", top: "-45px", right: "-395px", width: "275px", height: "240px", delay: 460 },
         { src: pictureSources[10], title: "porto1.png", top: "100px", right: "-265px", width: "250px", height: "235px", delay: 620 },
         { src: pictureSources[11], title: "porto2.png", top: "190px", right: "-380px", width: "265px", height: "225px", delay: 780 },
-        { src: pictureSources[12], title: "tree.png", top: "-205px", right: "-135px", width: "200px", height: "185px", delay: 940 },
+        { src: pictureSources[12], title: "tree.png", top: "-205px", right: "-185px", width: "200px", height: "185px", delay: 940 },
         { src: pictureSources[13], title: "vegetacao.png", top: "215px", right: "-165px", width: "225px", height: "200px", delay: 1100 },
         { src: pictureSources[14], title: "Açores", top: "-275px", left: "-320px", width: "220px", height: "190px", delay: 1240 },
         //{ src: pictureSources[15], title: "medrawn.png", top: "-15px", left: "-410px", width: "210px", height: "190px", delay: 1380 },
@@ -50,6 +50,12 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const container = document.querySelector(".about-popups-container");
     if (!container) return;
+    const aboutSection = document.getElementById("about");
+    const topBar = document.querySelector(".TopBar");
+    const containerTopInSection = container.getBoundingClientRect().top - aboutSection.getBoundingClientRect().top;
+    const verticalPositionScale = 1.2;
+    const minimumPopupTop = Math.min(...popupData.map(data => parseFloat(data.top) * verticalPositionScale));
+    const clearTop = topBar.getBoundingClientRect().bottom - containerTopInSection + 12;
 
     let highestZ = 10;
     const popupElements = [];
@@ -58,9 +64,10 @@ document.addEventListener("DOMContentLoaded", () => {
         const windowDiv = document.createElement("div");
         windowDiv.className = "popup-image-window";
         
-        windowDiv.style.width = data.width;
-        windowDiv.style.height = data.height;
-        windowDiv.style.top = data.top;
+        windowDiv.style.width = `${Math.round(parseFloat(data.width) * 1.05)}px`;
+        windowDiv.style.height = `${Math.round(parseFloat(data.height) * 1.05)}px`;
+        const popupTop = parseFloat(data.top) * verticalPositionScale;
+        windowDiv.style.top = `${popupTop < clearTop ? clearTop + popupTop - minimumPopupTop : popupTop}px`;
         if (data.left) windowDiv.style.left = data.left;
         if (data.right) windowDiv.style.right = data.right;
         
@@ -145,7 +152,6 @@ document.addEventListener("DOMContentLoaded", () => {
         popupElements.push(windowDiv);
     });
 
-    const aboutSection = document.getElementById("about");
     const snapContainer = document.querySelector(".SnapContainer");
 
     const observerOptions = {
