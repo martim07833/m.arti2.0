@@ -36,26 +36,17 @@ document.addEventListener("DOMContentLoaded", () => {
     projects.forEach((project, index) => {
         const item = document.createElement("article");
         item.className = "work-item";
-        item.style.transitionDelay = `${index * 90}ms`;
-
-        const tagsMarkup = project.tech
-            .map(t => `<span class="work-tag">${t}</span>`)
-            .join("");
+        item.style.transitionDelay = `${index * 80}ms`;
 
         item.innerHTML = `
-            <div class="work-window-bar">
-                <span class="work-window-label">0${index + 1} // ${project.tag}</span>
-                <span class="work-window-dots" aria-hidden="true">
-                    <span></span><span></span>
-                </span>
-            </div>
             <div class="work-image-container">
                 <img src="${project.image}" alt="${project.title} preview" class="work-image">
             </div>
             <div class="work-info">
+                <div class="work-meta">0${index + 1} · ${project.tag}</div>
                 <h4 class="work-title">${project.title}</h4>
                 <p class="work-description">${project.description}</p>
-                <div class="work-tags">${tagsMarkup}</div>
+                <p class="work-tech">${project.tech.join(" · ")}</p>
             </div>
         `;
         container.appendChild(item);
