@@ -1,0 +1,59 @@
+#cv.PageSection {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    /* Clears fixed TopBar (Header + 150px Marquee) */
+    padding: 300px 32px 24px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+#cv h2 {
+    margin: 0 0 14px 0;
+    font-size: clamp(1.8rem, 2.8vw, 2.4rem);
+    color: var(--color-secondary);
+    flex-shrink: 0;
+}
+
+.cv-viewer-wrap {
+    width: 100%;
+    max-width: 1000px;
+    flex: 1;
+    min-height: 0;
+    border: 2px solid var(--color-secondary);
+    border-radius: 14px;
+    box-shadow: 4px 4px 0px var(--color-primary);
+    overflow: hidden;
+    background: #f6fafa;
+}
+
+.cv-pdf-frame {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+}
+
+.cv-fallback {
+    padding: 24px;
+    margin: 0;
+    font-size: 1rem;
+    color: var(--color-secondary);
+    text-align: center;
+}
+
+.cv-fallback a {
+    color: var(--color-secondary);
+    font-weight: 700;
+}
+
+@media (max-height: 800px), (max-width: 760px) {
+    #cv.PageSection {
+        padding: 195px 16px 16px;
+    }
+
+    #cv h2 {
+        margin-bottom: 10px;
+    }
+}
