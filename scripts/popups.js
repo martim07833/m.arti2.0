@@ -57,6 +57,48 @@ document.addEventListener("DOMContentLoaded", () => {
     const minimumPopupTop = Math.min(...popupData.map(data => parseFloat(data.top) * verticalPositionScale));
     const clearTop = topBar.getBoundingClientRect().bottom - containerTopInSection + 12;
 
+    // Create fullscreen lightbox modal once
+    const lightbox = document.createElement("div");
+    lightbox.className = "popup-lightbox";
+    lightbox.setAttribute("aria-hidden", "true");
+    lightbox.innerHTML = `
+        <div class="popup-lightbox-window" role="dialog" aria-modal="true">
+            <div class="popup-header">
+                <span class="popup-title"></span>
+                <button type="button" class="popup-close-icon" aria-label="Close fullscreen image">×</button>
+            </div>
+            <img class="popup-lightbox-image" src="" alt="Fullscreen preview">
+        </div>
+    `;
+    document.body.appendChild(lightbox);
+
+    const lightboxTitle = lightbox.querySelector(".popup-title");
+    const lightboxImg = lightbox.querySelector(".popup-lightbox-image");
+    const lightboxClose = lightbox.querySelector(".popup-close-icon");
+
+    const openFullscreen = (src, title) => {
+        lightboxImg.src = src;
+        lightboxImg.alt = title;
+        lightboxTitle.textContent = title;
+        lightbox.classList.add("is-open");
+        lightbox.setAttribute("aria-hidden", "false");
+    };
+
+    const closeFullscreen = () => {
+        lightbox.classList.remove("is-open");
+        lightbox.setAttribute("aria-hidden", "true");
+    };
+
+    lightboxClose.addEventListener("click", closeFullscreen);
+    lightbox.addEventListener("click", (e) => {
+        if (e.target === lightbox) closeFullscreen();
+    });
+    document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && lightbox.classList.contains("is-open")) {
+            closeFullscreen();
+        }
+    });
+
     let highestZ = 10;
     const popupElements = [];
 
@@ -139,14 +181,22 @@ document.addEventListener("DOMContentLoaded", () => {
             }, 250); 
         });
 
+        const imgWrap = document.createElement("div");
+        imgWrap.className = "popup-image-trigger";
+        imgWrap.title = "Click to view fullscreen";
+        imgWrap.addEventListener("click", () => {
+            openFullscreen(data.src, data.title);
+        });
+
         const img = document.createElement("img");
         img.className = "popup-image-content";
         img.src = data.src;
-        img.alt = "Popup image";
+        img.alt = data.title;
         new Image().src = data.src;
 
+        imgWrap.appendChild(img);
         windowDiv.appendChild(headerDiv);
-        windowDiv.appendChild(img);
+        windowDiv.appendChild(imgWrap);
         
         container.appendChild(windowDiv);
         popupElements.push(windowDiv);
