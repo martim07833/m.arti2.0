@@ -3,7 +3,7 @@ document.addEventListener("DOMContentLoaded", () => {
         {
             role: "Head of the Image Department and Member of the Executive Board",
             organization: "NIFEUP",
-            period: "May 2026 – May 2027",
+            period: "May 2026 – Present",
             summary: "Responsible for the visual aspect of thestudent union, from social media posts to the UI/UX of the projects developed by the union. In charge of the department's budget and the coordination of the team, ensuring that all visual content aligns with the union's branding and objectives.",
             highlights: ["Department Oversight", "Branding Coordination", "Workflow Optimization", "UI/UX Design"]
         },
