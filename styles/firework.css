@@ -1,0 +1,99 @@
+.home-fireworks {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    overflow: hidden;
+}
+
+.firework-burst {
+    position: absolute;
+    transform: translate(-50%, -50%) rotate(var(--fw-rot, 0deg));
+    pointer-events: none;
+    overflow: visible;
+}
+
+.fw-core {
+    fill: var(--fw-color, var(--color-primary));
+    transform-origin: 50px 50px;
+    animation: fw-core-pop var(--fw-dur, 1.4s) cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.fw-ray {
+    fill: none;
+    stroke: var(--fw-color, var(--color-primary));
+    stroke-linecap: round;
+    stroke-dasharray: var(--ray-len, 36);
+    stroke-dashoffset: var(--ray-len, 36);
+    animation: fw-ray-shoot var(--fw-dur, 1.4s) cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.fw-sparkle {
+    fill: var(--fw-color, var(--color-primary));
+    transform-origin: center;
+    transform-box: fill-box;
+    opacity: 0;
+    animation: fw-sparkle-twinkle var(--fw-dur, 1.4s) ease-out forwards;
+}
+
+@keyframes fw-core-pop {
+    0% {
+        opacity: 0;
+        transform: scale(0);
+    }
+    14% {
+        opacity: 1;
+        transform: scale(1.2);
+    }
+    32% {
+        opacity: 0.9;
+        transform: scale(0.75);
+    }
+    55%, 100% {
+        opacity: 0;
+        transform: scale(0);
+    }
+}
+
+@keyframes fw-ray-shoot {
+    0%, 10% {
+        opacity: 0;
+        stroke-dashoffset: var(--ray-len, 36);
+    }
+    18% {
+        opacity: 1;
+    }
+    52% {
+        opacity: 1;
+        stroke-dashoffset: 0;
+    }
+    82% {
+        opacity: 0.85;
+        stroke-dashoffset: calc(var(--ray-len, 36) * -0.45);
+    }
+    100% {
+        opacity: 0;
+        stroke-dashoffset: calc(var(--ray-len, 36) * -1);
+    }
+}
+
+@keyframes fw-sparkle-twinkle {
+    0%, 35% {
+        opacity: 0;
+        transform: scale(0);
+    }
+    55% {
+        opacity: 1;
+        transform: scale(1.1);
+    }
+    100% {
+        opacity: 0;
+        transform: scale(0.2);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .home-fireworks {
+        display: none;
+    }
+}
