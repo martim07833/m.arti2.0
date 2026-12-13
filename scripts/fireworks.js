@@ -88,45 +88,42 @@ document.addEventListener("DOMContentLoaded", () => {
         const core = document.createElementNS(SVG_NS, "circle");
         core.setAttribute("cx", "50");
         core.setAttribute("cy", "50");
-        core.setAttribute("r", "3.4");
+        core.setAttribute("r", "3.6");
         core.classList.add("fw-core");
         svg.appendChild(core);
 
-        // 2. Organic curved rays shooting outward
-        const rayCount = 8 + Math.floor(Math.random() * 4);
+        // 2. Denser ring of straight rays shooting outward
+        const rayCount = 14 + Math.floor(Math.random() * 6);
+
         for (let i = 0; i < rayCount; i++) {
             const baseAngle = (i / rayCount) * Math.PI * 2;
-            const angle = baseAngle + (Math.random() - 0.5) * 0.24;
+            const angle = baseAngle + (Math.random() - 0.5) * 0.14;
 
-            const innerR = 7 + Math.random() * 4;
-            const outerR = 32 + Math.random() * 14;
-            const midR = (innerR + outerR) * 0.52;
-
-            const bend = (Math.random() - 0.5) * 0.28;
+            const innerR = 6.5 + Math.random() * 3.5;
+            const lengthScale = i % 2 === 0 ? 1.0 : 0.78;
+            const outerR = (28 + Math.random() * 14) * lengthScale;
 
             const x1 = 50 + Math.cos(angle) * innerR;
             const y1 = 50 + Math.sin(angle) * innerR;
-            const cx = 50 + Math.cos(angle + bend) * midR;
-            const cy = 50 + Math.sin(angle + bend) * midR;
-            const x2 = 50 + Math.cos(angle + bend * 1.4) * outerR;
-            const y2 = 50 + Math.sin(angle + bend * 1.4) * outerR;
+            const x2 = 50 + Math.cos(angle) * outerR;
+            const y2 = 50 + Math.sin(angle) * outerR;
 
-            const path = document.createElementNS(SVG_NS, "path");
-            path.setAttribute(
-                "d",
-                `M ${x1.toFixed(1)} ${y1.toFixed(1)} Q ${cx.toFixed(1)} ${cy.toFixed(1)} ${x2.toFixed(1)} ${y2.toFixed(1)}`
-            );
-            path.setAttribute("stroke-width", (2.6 + Math.random() * 1.1).toFixed(1));
-            path.style.setProperty("--ray-len", Math.round(outerR - innerR + 6));
-            path.classList.add("fw-ray");
-            svg.appendChild(path);
+            const line = document.createElementNS(SVG_NS, "line");
+            line.setAttribute("x1", x1.toFixed(1));
+            line.setAttribute("y1", y1.toFixed(1));
+            line.setAttribute("x2", x2.toFixed(1));
+            line.setAttribute("y2", y2.toFixed(1));
+            line.setAttribute("stroke-width", (2.1 + Math.random() * 0.9).toFixed(1));
+            line.style.setProperty("--ray-len", Math.round(outerR - innerR + 6));
+            line.classList.add("fw-ray");
+            svg.appendChild(line);
 
             if (i % 2 === 0) {
-                const dotR = outerR + 4 + Math.random() * 3;
+                const dotR = outerR + 3.5 + Math.random() * 2.5;
                 const dot = document.createElementNS(SVG_NS, "circle");
-                dot.setAttribute("cx", (50 + Math.cos(angle + bend * 1.4) * dotR).toFixed(1));
-                dot.setAttribute("cy", (50 + Math.sin(angle + bend * 1.4) * dotR).toFixed(1));
-                dot.setAttribute("r", "1.6");
+                dot.setAttribute("cx", (50 + Math.cos(angle) * dotR).toFixed(1));
+                dot.setAttribute("cy", (50 + Math.sin(angle) * dotR).toFixed(1));
+                dot.setAttribute("r", "1.5");
                 dot.classList.add("fw-sparkle");
                 svg.appendChild(dot);
             }
