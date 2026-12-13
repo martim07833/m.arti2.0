@@ -5,64 +5,149 @@ document.addEventListener("DOMContentLoaded", () => {
             tag: "Full-Stack Web",
             tech: ["Laravel", "Docker", "PostgreSQL"],
             description: "An interactive transactional ticketing web platform built for databases and web applications laboratory coursework.",
-            image: "components/misc/Phones.png"
+            image: "components/misc/Phones.png",
+            links: [
+                { label: "Demo Video", href: "#", kind: "external" },
+                { label: "GitLab", href: "#", kind: "external" }
+            ]
         },
         {
             title: "Computer Graphics",
             tag: "Graphics & Shaders",
             tech: ["WebCGF", "GLSL Shaders", "3D Scene"],
             description: "An interactive 3D WebCGF scene featuring custom shaders and procedural elements built for Computer Graphics coursework.",
-            image: "components/misc/Phones.png"
+            image: "components/misc/Phones.png",
+            links: [
+                { label: "Demo Video", href: "#", kind: "external" },
+                { label: "GitLab", href: "#", kind: "external" }
+            ]
         },
         {
             title: "CheckCash",
             tag: "UI/UX & Prototyping",
             tech: ["Figma", "UI/UX Design", "Interactive Prototype"],
             description: "End-to-end UI/UX design and a functioning interactive prototype built in Figma for the CheckCash app.",
-            image: "components/misc/Phones.png"
+            image: "components/misc/Phones.png",
+            links: [
+                { label: "Figma Prototype", href: "#", kind: "external" }
+            ]
         },
         {
             title: "Immersive Digital Twin",
             tag: "3D Simulation",
             tech: ["Omniverse", "OpenUSD", "Python"],
             description: "A procedural multi-tiered digital twin framework built in NVIDIA Omniverse Kit SDK simulating maritime oil spill spread patterns.",
-            image: "components/misc/Phones.png"
+            image: "components/misc/Phones.png",
+            links: [
+                { label: "Scientific Poster", href: "#", kind: "external" },
+                { label: "GitLab", href: "#", kind: "external" }
+            ]
         },
         {
             title: "Compiler Toolchain",
             tag: "Systems & Compilers",
             tech: ["Java", "ANTLR4", "OLLIR"],
             description: "A multi-stage language compiler utilizing ANTLR, performing semantic analysis and emitting optimized OLLIR code.",
-            image: "components/misc/Phones.png"
+            image: "components/misc/Phones.png",
+            links: [
+                { label: "GitLab", href: "#", kind: "external" }
+            ]
         },
         {
-            title: "Inclui",
-            tag: "Mobile App",
-            tech: ["Flutter", "Dart"],
-            description: "A cross-platform mobile accessibility app built with Flutter enabling users to crowdsource and locate accessible venues. Heavily responsible for it's UI/UX design and implementation.",
-            image: "components/misc/Phones.png"
+            title: "Fallbound",
+            tag: "2D Platformer · Java",
+            tech: ["Java", "Design Patterns", "2D Platformer"],
+            description: "We wanted a simple, fun game with clean, well-written code. To achieve this, we explored Java design patterns to ensure the code is clear and effective. We designed a 2D platformer where the player falls through platforms, shooting enemies and trying to survive as long as possible. For this, the player movement must be refined to feel smooth and responsive. Your objective is to survive as long as possible.",
+            image: "components/misc/Phones.png",
+            links: [
+                { label: "GitHub", href: "#", kind: "external" }
+            ]
         }
     ];
 
     const container = document.getElementById("work-projects");
     if (!container) return;
 
+    // Create a single lightbox overlay for zooming in on work card images
+    const lightbox = document.createElement("div");
+    lightbox.className = "work-lightbox";
+    lightbox.setAttribute("aria-hidden", "true");
+    lightbox.innerHTML = `
+        <div class="work-lightbox-inner" role="dialog" aria-modal="true">
+            <button type="button" class="work-lightbox-close" aria-label="Close zoomed image">×</button>
+            <img class="work-lightbox-image" src="" alt="">
+        </div>
+    `;
+    document.body.appendChild(lightbox);
+
+    const lightboxImg = lightbox.querySelector(".work-lightbox-image");
+    const lightboxClose = lightbox.querySelector(".work-lightbox-close");
+
+    const openImageZoom = (src, title) => {
+        lightboxImg.src = src;
+        lightboxImg.alt = `${title} enlarged preview`;
+        lightbox.classList.add("is-open");
+        lightbox.setAttribute("aria-hidden", "false");
+    };
+
+    const closeImageZoom = () => {
+        lightbox.classList.remove("is-open");
+        lightbox.setAttribute("aria-hidden", "true");
+    };
+
+    lightboxClose.addEventListener("click", closeImageZoom);
+    lightbox.addEventListener("click", (e) => {
+        if (e.target === lightbox) closeImageZoom();
+    });
+    document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && lightbox.classList.contains("is-open")) {
+            closeImageZoom();
+        }
+    });
+
     projects.forEach((project, index) => {
         const item = document.createElement("article");
         item.className = "work-item";
         item.style.transitionDelay = `${index * 80}ms`;
 
+        const buttonsMarkup = (project.links || [])
+            .map((link, btnIndex) => {
+                const variantClass = btnIndex === 0 ? "work-btn work-btn-primary" : "work-btn";
+                return `
+                    <a
+                        href="${link.href}"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="${variantClass}"
+                    >${link.label}</a>
+                `;
+            })
+            .join("");
+
         item.innerHTML = `
-            <div class="work-image-container">
+            <div class="work-image-container" role="button" tabindex="0" aria-label="Zoom in on ${project.title} image">
                 <img src="${project.image}" alt="${project.title} preview" class="work-image">
             </div>
             <div class="work-info">
                 <div class="work-meta">0${index + 1} · ${project.tag}</div>
                 <h4 class="work-title">${project.title}</h4>
                 <p class="work-description">${project.description}</p>
+                <div class="work-actions">${buttonsMarkup}</div>
                 <p class="work-tech">${project.tech.join(" · ")}</p>
             </div>
         `;
+
+        const imgContainer = item.querySelector(".work-image-container");
+        imgContainer.addEventListener("click", () => {
+            openImageZoom(project.image, project.title);
+        });
+        imgContainer.addEventListener("keydown", (e) => {
+            if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault();
+                openImageZoom(project.image, project.title);
+            }
+        });
+
         container.appendChild(item);
     });
 
