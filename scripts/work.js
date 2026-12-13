@@ -27,6 +27,20 @@ document.addEventListener("DOMContentLoaded", () => {
             tech: ["Java", "ANTLR4", "OLLIR"],
             description: "A multi-stage language compiler utilizing ANTLR, performing semantic analysis and emitting optimized OLLIR code.",
             image: "components/misc/Phones.png"
+        },
+        {
+            title: "Computer Graphics",
+            tag: "Graphics & Shaders",
+            tech: ["WebCGF", "GLSL Shaders", "3D Scene"],
+            description: "An interactive 3D WebCGF scene featuring custom shaders and procedural elements built for Computer Graphics coursework.",
+            image: "components/misc/Phones.png"
+        },
+        {
+            title: "CheckCash",
+            tag: "UI/UX & Prototyping",
+            tech: ["Figma", "UI/UX Design", "Interactive Prototype"],
+            description: "End-to-end UI/UX design and a functioning interactive prototype built in Figma for the CheckCash app.",
+            image: "components/misc/Phones.png"
         }
     ];
 
