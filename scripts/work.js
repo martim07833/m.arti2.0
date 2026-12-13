@@ -8,14 +8,21 @@ document.addEventListener("DOMContentLoaded", () => {
             image: "components/misc/Phones.png"
         },
         {
-            title: "Inclui",
-            tag: "Mobile App",
-            tech: ["Flutter", "Dart"],
-            description: "A cross-platform mobile accessibility app built with Flutter enabling users to crowdsource and locate accessible venues.",
+            title: "Computer Graphics",
+            tag: "Graphics & Shaders",
+            tech: ["WebCGF", "GLSL Shaders", "3D Scene"],
+            description: "An interactive 3D WebCGF scene featuring custom shaders and procedural elements built for Computer Graphics coursework.",
             image: "components/misc/Phones.png"
         },
         {
-            title: "Digital Twin Imersivo",
+            title: "CheckCash",
+            tag: "UI/UX & Prototyping",
+            tech: ["Figma", "UI/UX Design", "Interactive Prototype"],
+            description: "End-to-end UI/UX design and a functioning interactive prototype built in Figma for the CheckCash app.",
+            image: "components/misc/Phones.png"
+        },
+        {
+            title: "Immersive Digital Twin",
             tag: "3D Simulation",
             tech: ["Omniverse", "OpenUSD", "Python"],
             description: "A procedural multi-tiered digital twin framework built in NVIDIA Omniverse Kit SDK simulating maritime oil spill spread patterns.",
@@ -29,17 +36,10 @@ document.addEventListener("DOMContentLoaded", () => {
             image: "components/misc/Phones.png"
         },
         {
-            title: "Computer Graphics",
-            tag: "Graphics & Shaders",
-            tech: ["WebCGF", "GLSL Shaders", "3D Scene"],
-            description: "An interactive 3D WebCGF scene featuring custom shaders and procedural elements built for Computer Graphics coursework.",
-            image: "components/misc/Phones.png"
-        },
-        {
-            title: "CheckCash",
-            tag: "UI/UX & Prototyping",
-            tech: ["Figma", "UI/UX Design", "Interactive Prototype"],
-            description: "End-to-end UI/UX design and a functioning interactive prototype built in Figma for the CheckCash app.",
+            title: "Inclui",
+            tag: "Mobile App",
+            tech: ["Flutter", "Dart"],
+            description: "A cross-platform mobile accessibility app built with Flutter enabling users to crowdsource and locate accessible venues. Heavily responsible for it's UI/UX design and implementation.",
             image: "components/misc/Phones.png"
         }
     ];
