@@ -6,7 +6,8 @@ const pictures = [
     "components/pictures/moggers.png",
     "components/pictures/oferenda.png",
     "components/pictures/recrutas.png",
-    "components/pictures/sushi.png"
+    "components/pictures/sushi.png",
+    "components/pictures/pink-plant.png"
 ];
 
 const image = document.getElementById("slideshow-image");

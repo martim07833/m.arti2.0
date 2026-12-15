@@ -1,44 +1,57 @@
 #about.PageSection { /* overrides*/
     display: grid;
-    grid-template-columns: 1fr minmax(auto, 800px) 1fr;
+    grid-template-columns: 1fr minmax(0, 480px) 1fr;
     grid-template-rows: auto auto;
     align-content: center;
     justify-items: center;
     padding-top: 260px;
+    padding-bottom: 48px;
     padding-left: 16px;
     padding-right: 16px;
     position: relative;
+    overflow-y: auto;
+    scrollbar-width: none;
+}
+
+#about.PageSection::-webkit-scrollbar {
+    display: none;
 }
 
 #about h2 {
     grid-column: 1 / -1;
-    margin-bottom: 20px;
+    margin: 0 0 6px 0;
 }
 
-#about .about-content{
+#about .about-content {
     grid-column: 2;
+    width: 100%;
+    margin-top: 32px;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 60px;
+    gap: 28px;
     z-index: 2;
     pointer-events: none;
 }
 
 #about .about-text {
-   text-align: center;
-    margin: 0;
+    max-width: 46ch;
+    width: 100%;
+    font-size: clamp(1.02rem, 1.25vw, 1.16rem);
+    text-align: center;
+    line-height: 1.55;
+    margin: 0 auto;
 }
 
 .about-location-map {
     position: relative;
-    width: 145px;
-    height:auto;
+    width: 118px;
+    height: auto;
     pointer-events: auto;
     filter: drop-shadow(3px 3px 6px rgba(0, 0, 0, 0.18));
 }
 
-.about-location-map img{
+.about-location-map img {
     width: 100%;
     height: auto;
     display: block;
@@ -68,7 +81,6 @@
     left: calc(100% + 8px);
     transform: translate(-6px, -50%) scale(0.95);
 }
-
 
 .map-tooltip::before {
     top: 50%;

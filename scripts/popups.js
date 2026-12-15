@@ -20,32 +20,44 @@ document.addEventListener("DOMContentLoaded", () => {
         "components/pictures/about/serenata.png",
         "components/pictures/about/spin.gif",
         "components/pictures/about/sugois.png",
+        "components/pictures/about/chinese.png",
+        "components/pictures/about/atomium.png",
+        "components/pictures/about/sunlight.png",
+        "components/pictures/about/ue.png",
+        "components/pictures/about/meeee.png",
+        "components/pictures/about/megasugoi.png",
+        "components/pictures/about/sunlight.png"
     ];
 
     const popupData = [
-        // left side popups
-        { src: pictureSources[0], title: "arvore.png", top: "-255px", left: "-380px", width: "255px", height: "220px", delay: 80 },
-        { src: pictureSources[1], title: "catedral.png", top: "-165px", left: "-250px", width: "230px", height: "205px", delay: 220 },
-        { src: pictureSources[2], title: "donostia.png", top: "-65px", left: "-400px", width: "275px", height: "235px", delay: 380 },
-        { src: pictureSources[3], title: "e-girls.png", top: "85px", left: "-270px", width: "245px", height: "255px", delay: 540 },
-        { src: pictureSources[4], title: "acores.png", top: "175px", left: "-390px", width: "265px", height: "220px", delay: 700 },
-        { src: pictureSources[5], title: "finn.png", top: "-215px", left: "-190px", width: "195px", height: "180px", delay: 860 },
-        { src: pictureSources[6], title: "guimaraes.png", top: "225px", left: "-170px", width: "220px", height: "200px", delay: 1020 },
+        // left side popups (wider spread)
+        { src: pictureSources[0], title: "arvore.png", top: "-270px", left: "-585px", width: "225px", height: "195px", delay: 80 },
+        { src: pictureSources[1], title: "catedral.png", top: "-145px", left: "-445px", width: "205px", height: "180px", delay: 220 },
+        { src: pictureSources[2], title: "donostia.png", top: "-25px", left: "-630px", width: "235px", height: "205px", delay: 380 },
+        { src: pictureSources[3], title: "e-girls.png", top: "135px", left: "-455px", width: "215px", height: "215px", delay: 540 },
+        { src: pictureSources[4], title: "acores.png", top: "255px", left: "-615px", width: "230px", height: "195px", delay: 700 },
+        { src: pictureSources[5], title: "finn.png", top: "-225px", left: "-360px", width: "175px", height: "160px", delay: 860 },
+        { src: pictureSources[6], title: "guimaraes.png", top: "305px", left: "-355px", width: "195px", height: "175px", delay: 1020 },
+        { src: pictureSources[14], title: "acores2.png", top: "-325px", left: "-505px", width: "200px", height: "170px", delay: 1240 },
+        { src: pictureSources[16], title: "panquecas.png", top: "325px", left: "-525px", width: "200px", height: "170px", delay: 1520 },
+        { src: pictureSources[20], title: "chinese.png", top: "75px", left: "-650px", width: "205px", height: "175px", delay: 1660 },
+        { src: pictureSources[21], title: "atomium.png", top: "190px", left: "-640px", width: "200px", height: "175px", delay: 1730 },
+        { src: pictureSources[25], title: "megasugoi.png", top: "-330px", left: "-340px", width: "195px", height: "165px", delay: 2010 },
 
-        // right side popups
-        { src: pictureSources[7], title: "granizado.png", top: "-245px", right: "-370px", width: "260px", height: "225px", delay: 150 },
-        { src: pictureSources[8], title: "miazu.png", top: "-155px", right: "-240px", width: "235px", height: "210px", delay: 300 },
-        { src: pictureSources[9], title: "mia&lady.png", top: "-45px", right: "-395px", width: "275px", height: "240px", delay: 460 },
-        { src: pictureSources[10], title: "porto1.png", top: "100px", right: "-265px", width: "250px", height: "235px", delay: 620 },
-        { src: pictureSources[11], title: "porto2.png", top: "190px", right: "-380px", width: "265px", height: "225px", delay: 780 },
-        { src: pictureSources[12], title: "tree.png", top: "-205px", right: "-185px", width: "200px", height: "185px", delay: 940 },
-        { src: pictureSources[13], title: "vegetacao.png", top: "215px", right: "-165px", width: "225px", height: "200px", delay: 1100 },
-        { src: pictureSources[14], title: "acores2.png", top: "-275px", left: "-320px", width: "220px", height: "190px", delay: 1240 },
-        //{ src: pictureSources[15], title: "medrawn.png", top: "-15px", left: "-410px", width: "210px", height: "190px", delay: 1380 },
-        { src: pictureSources[16], title: "panquecas.png", top: "235px", left: "-320px", width: "220px", height: "190px", delay: 1520 },
-        { src: pictureSources[17], title: "serenata.png", top: "-275px", right: "-320px", width: "220px", height: "190px", delay: 1310 },
-        { src: pictureSources[18], title: "spin.gif", top: "-30px", right: "-410px", width: "210px", height: "190px", delay: 1450 },
-        { src: pictureSources[19], title: "sugois.png", top: "235px", right: "-320px", width: "220px", height: "190px", delay: 1590 }
+        // right side popups (wider spread)
+        { src: pictureSources[7], title: "granizado.png", top: "-265px", right: "-585px", width: "225px", height: "195px", delay: 150 },
+        { src: pictureSources[8], title: "miazu.png", top: "-140px", right: "-445px", width: "205px", height: "185px", delay: 300 },
+        { src: pictureSources[9], title: "mia&lady.png", top: "-20px", right: "-630px", width: "235px", height: "205px", delay: 460 },
+        { src: pictureSources[10], title: "porto1.png", top: "140px", right: "-455px", width: "215px", height: "205px", delay: 620 },
+        { src: pictureSources[11], title: "porto2.png", top: "260px", right: "-615px", width: "230px", height: "195px", delay: 780 },
+        { src: pictureSources[12], title: "tree.png", top: "-220px", right: "-360px", width: "180px", height: "165px", delay: 940 },
+        { src: pictureSources[13], title: "vegetacao.png", top: "305px", right: "-355px", width: "195px", height: "175px", delay: 1100 },
+        { src: pictureSources[17], title: "serenata.png", top: "-325px", right: "-505px", width: "200px", height: "170px", delay: 1310 },
+        { src: pictureSources[18], title: "spin.gif", top: "15px", right: "-645px", width: "190px", height: "170px", delay: 1450 },
+        { src: pictureSources[19], title: "sugois.png", top: "325px", right: "-525px", width: "200px", height: "170px", delay: 1590 },
+        { src: pictureSources[22], title: "sunlight.png", top: "-115px", right: "-640px", width: "200px", height: "170px", delay: 1800 },
+        { src: pictureSources[23], title: "ue.png", top: "80px", right: "-650px", width: "205px", height: "175px", delay: 1870 },
+        { src: pictureSources[24], title: "meee.png", top: "195px", right: "-640px", width: "200px", height: "175px", delay: 1940 }
     ];
 
     const container = document.querySelector(".about-popups-container");
@@ -55,7 +67,8 @@ document.addEventListener("DOMContentLoaded", () => {
     const containerTopInSection = container.getBoundingClientRect().top - aboutSection.getBoundingClientRect().top;
     const verticalPositionScale = 1.2;
     const minimumPopupTop = Math.min(...popupData.map(data => parseFloat(data.top) * verticalPositionScale));
-    const clearTop = topBar.getBoundingClientRect().bottom - containerTopInSection + 12;
+    const popupVerticalOffset = 36;
+    const clearTop = topBar.getBoundingClientRect().bottom - containerTopInSection + 12 + popupVerticalOffset;
 
     // Create fullscreen lightbox modal once
     const lightbox = document.createElement("div");
@@ -105,14 +118,14 @@ document.addEventListener("DOMContentLoaded", () => {
     popupData.forEach(data => {
         const windowDiv = document.createElement("div");
         windowDiv.className = "popup-image-window";
-        
+
         windowDiv.style.width = `${Math.round(parseFloat(data.width) * 1.05)}px`;
         windowDiv.style.height = `${Math.round(parseFloat(data.height) * 1.05)}px`;
         const popupTop = parseFloat(data.top) * verticalPositionScale;
         windowDiv.style.top = `${popupTop < clearTop ? clearTop + popupTop - minimumPopupTop : popupTop}px`;
         if (data.left) windowDiv.style.left = data.left;
         if (data.right) windowDiv.style.right = data.right;
-        
+
         windowDiv.style.transitionDelay = `${data.delay}ms`;
 
         const headerDiv = document.createElement("div");
@@ -178,7 +191,7 @@ document.addEventListener("DOMContentLoaded", () => {
             windowDiv.classList.add("is-closing");
             setTimeout(() => {
                 windowDiv.remove();
-            }, 250); 
+            }, 250);
         });
 
         const imgWrap = document.createElement("div");
@@ -197,7 +210,7 @@ document.addEventListener("DOMContentLoaded", () => {
         imgWrap.appendChild(img);
         windowDiv.appendChild(headerDiv);
         windowDiv.appendChild(imgWrap);
-        
+
         container.appendChild(windowDiv);
         popupElements.push(windowDiv);
     });
@@ -206,17 +219,17 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const observerOptions = {
         root: snapContainer,
-        threshold: 0.3 
+        threshold: 0.3
     };
 
-    let hasAnimated = false; 
+    let hasAnimated = false;
 
     const popupObserver = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
             if (entry.isIntersecting && !hasAnimated) {
                 popupElements.forEach(el => el.classList.add("animate-in"));
                 hasAnimated = true;
-                popupObserver.unobserve(entry.target); 
+                popupObserver.unobserve(entry.target);
             }
         });
     }, observerOptions);
