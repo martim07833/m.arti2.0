@@ -63,12 +63,10 @@ document.addEventListener("DOMContentLoaded", () => {
     const container = document.querySelector(".about-popups-container");
     if (!container) return;
     const aboutSection = document.getElementById("about");
-    const topBar = document.querySelector(".TopBar");
-    const containerTopInSection = container.getBoundingClientRect().top - aboutSection.getBoundingClientRect().top;
     const verticalPositionScale = 1.2;
-    const minimumPopupTop = Math.min(...popupData.map(data => parseFloat(data.top) * verticalPositionScale));
-    const popupVerticalOffset = 36;
-    const clearTop = topBar.getBoundingClientRect().bottom - containerTopInSection + 12 + popupVerticalOffset;
+    const popupVerticalOffset = 0; 
+    const popupSizeScale = 1.18; 
+    const baseOffset = popupVerticalOffset;
 
     // Create fullscreen lightbox modal once
     const lightbox = document.createElement("div");
@@ -119,10 +117,10 @@ document.addEventListener("DOMContentLoaded", () => {
         const windowDiv = document.createElement("div");
         windowDiv.className = "popup-image-window";
 
-        windowDiv.style.width = `${Math.round(parseFloat(data.width) * 1.05)}px`;
-        windowDiv.style.height = `${Math.round(parseFloat(data.height) * 1.05)}px`;
-        const popupTop = parseFloat(data.top) * verticalPositionScale;
-        windowDiv.style.top = `${popupTop < clearTop ? clearTop + popupTop - minimumPopupTop : popupTop}px`;
+        windowDiv.style.width = `${Math.round(parseFloat(data.width) * popupSizeScale)}px`;
+        windowDiv.style.height = `${Math.round(parseFloat(data.height) * popupSizeScale)}px`;
+        const popupTop = parseFloat(data.top) * verticalPositionScale + baseOffset;
+        windowDiv.style.top = `${popupTop}px`;
         if (data.left) windowDiv.style.left = data.left;
         if (data.right) windowDiv.style.right = data.right;
 

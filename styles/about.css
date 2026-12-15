@@ -1,6 +1,6 @@
 #about.PageSection { /* overrides*/
     display: grid;
-    grid-template-columns: 1fr minmax(0, 480px) 1fr;
+    grid-template-columns: 1fr minmax(0, 560px) 1fr; 
     grid-template-rows: auto auto;
     align-content: center;
     justify-items: center;
@@ -26,31 +26,34 @@
     grid-column: 2;
     width: 100%;
     margin-top: 32px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 28px;
+    display: block; 
     z-index: 2;
     pointer-events: none;
 }
 
 #about .about-text {
-    max-width: 46ch;
     width: 100%;
     font-size: clamp(1.02rem, 1.25vw, 1.16rem);
-    text-align: center;
+    text-align: left;
     line-height: 1.55;
-    margin: 0 auto;
+    margin: 0 0 20px 0;
+}
+
+#about .about-text:last-child {
+    margin-bottom: 0;
 }
 
 .about-location-map {
     position: relative;
-    width: 118px;
+    float: right;
+    width: 135px;
     height: auto;
+    margin: 4px 0 12px 24px;
+    shape-outside: url("../components/misc/Pvz.svg"); 
+    shape-margin: 14px;
     pointer-events: auto;
     filter: drop-shadow(3px 3px 6px rgba(0, 0, 0, 0.18));
 }
-
 .about-location-map img {
     width: 100%;
     height: auto;
