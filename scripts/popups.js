@@ -63,9 +63,11 @@ document.addEventListener("DOMContentLoaded", () => {
     const container = document.querySelector(".about-popups-container");
     if (!container) return;
     const aboutSection = document.getElementById("about");
-    const verticalPositionScale = 1.2;
-    const popupVerticalOffset = 0; 
-    const popupSizeScale = 1.18; 
+    const verticalPositionScale = 0.78;
+    const popupVerticalOffset = 95;
+    const popupSizeScale = 1.04;
+    const horizontalSpreadScale = 0.72;
+    const horizontalInwardOffset = -90;
     const baseOffset = popupVerticalOffset;
 
     // Create fullscreen lightbox modal once
@@ -120,9 +122,13 @@ document.addEventListener("DOMContentLoaded", () => {
         windowDiv.style.width = `${Math.round(parseFloat(data.width) * popupSizeScale)}px`;
         windowDiv.style.height = `${Math.round(parseFloat(data.height) * popupSizeScale)}px`;
         const popupTop = parseFloat(data.top) * verticalPositionScale + baseOffset;
-        windowDiv.style.top = `${popupTop}px`;
-        if (data.left) windowDiv.style.left = data.left;
-        if (data.right) windowDiv.style.right = data.right;
+        windowDiv.style.top = `${popupTop}px`;const getAdjustedHorizontal = (rawValue) => {
+            const numeric = parseFloat(rawValue);
+                return `${Math.round(numeric * horizontalSpreadScale + horizontalInwardOffset)}px`;
+            };
+
+        if (data.left) windowDiv.style.left = getAdjustedHorizontal(data.left);
+        if (data.right) windowDiv.style.right = getAdjustedHorizontal(data.right);
 
         windowDiv.style.transitionDelay = `${data.delay}ms`;
 
