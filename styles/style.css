@@ -94,28 +94,6 @@ body {
     background: rgba(68, 217, 209, 0.24);
 }
 
-.marquee-toggle-tooltip {
-    top: calc(100% + 6px);
-    left: 50%;
-    transform: translate(-50%, -6px) scale(0.95);
-}
-
-.marquee-toggle-tooltip::before {
-    bottom: 100%;
-    left: 50%;
-    transform: translateX(-50%);
-    border-color: transparent transparent var(--color-primary) transparent;
-}
-
-.MarqueeToggleBtn:hover .marquee-toggle-tooltip,
-.MarqueeToggleBtn:focus-visible .marquee-toggle-tooltip {
-    opacity: 1;
-    transform: translate(-50%, 0) scale(1);
-}
-
-.Marquee.is-hidden {
-    display: none;
-}
 
 .SnapContainer {
     height: 100vh;
@@ -195,16 +173,22 @@ body {
 }
 
 .marquee-tooltip {
-    top: calc(100% + 4px);
+    top: 4px;
     left: 50%;
-    transform: translate(-50%, -6px) scale(0.95);
+    transform: translate(-50%, 6px) scale(0.95);
 }
 
 .marquee-tooltip::before {
-    bottom: 100%;
+    top: 100%;
     left: 50%;
     transform: translateX(-50%);
-    border-color: transparent transparent var(--color-primary) transparent;
+    border-color: var(--color-primary) transparent transparent transparent;
+}
+
+.MarqueeLink:hover .marquee-tooltip,
+.MarqueeLink:focus-visible .marquee-tooltip {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
 }
 
 .MarqueeLink {
