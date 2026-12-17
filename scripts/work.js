@@ -7,8 +7,7 @@ document.addEventListener("DOMContentLoaded", () => {
             description: "An interactive transactional ticketing web platform built for databases and web applications laboratory coursework.",
             image: "components/misc/Phones.png",
             links: [
-                { label: "Demo Video", href: "#", kind: "external" },
-                { label: "GitLab", href: "#", kind: "external" }
+                { label: "Demo Video", href: "https://youtu.be/evm4ppg4Q6U", kind: "external" }
             ]
         },
         {
