@@ -19,6 +19,7 @@
 
     <body>
         <div class="TopBar">
+            <div class="HeaderRow">
                 <header class="Header" data-layer="Header">
                     <nav class="HeaderNav" aria-label="Main navigation">
                         <a href="#home" class="NavItem home active" data-layer="HOME">HOME</a>
@@ -28,10 +29,22 @@
                         <a href="#cv" class="NavItem cv" data-layer="CV">CV</a>
                     </nav>
                 </header>
-            
-                <section class="Marquee" data-layer="Marquee">
-                    <div id="marquee-track" class="MarqueeTrack"></div>
-                </section>
+
+                <button
+                    id="marquee-toggle"
+                    type="button"
+                    class="MarqueeToggleBtn"
+                    aria-expanded="true"
+                    aria-controls="marquee-section"
+                    aria-label="Hide marquee">
+                    <span class="MarqueeToggleIcon" aria-hidden="true">−</span>
+                    <span class="custom-tooltip marquee-toggle-tooltip" aria-hidden="true">hide marquee</span>
+                </button>
+            </div>
+
+            <section id="marquee-section" class="Marquee" data-layer="Marquee">
+                <div id="marquee-track" class="MarqueeTrack"></div>
+            </section>
         </div>
 
         <main class="SnapContainer">
