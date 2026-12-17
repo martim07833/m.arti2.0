@@ -25,7 +25,7 @@ document.addEventListener("DOMContentLoaded", () => {
         {
             title: "CheckCash",
             tag: "UI/UX & Prototyping",
-            tech: ["Figma", "UI/UX Design", "Interactive Prototype"],
+            tech: ["Figma", "UI/UX Design", "Interactive Prototyping"],
             description: "End-to-end UI/UX design and a functioning interactive prototype built in Figma for the CheckCash app.",
             image: "components/misc/Phones.png",
             links: [
@@ -44,6 +44,17 @@ document.addEventListener("DOMContentLoaded", () => {
             ]
         },
         {
+            title: "Portfolio Website",
+            tag: "Web Development",
+            tech: ["HTML", "CSS", "JavaScript"],
+            description: "This very portfolio website, built from scratch!",
+            image: "components/misc/Phones.png",
+            links: [
+                { label: "Live Site", href: "#", kind: "external" },
+                { label: "GitHub", href: "#", kind: "external" }
+            ]
+        },
+        {
             title: "Compiler Toolchain",
             tag: "Systems & Compilers",
             tech: ["Java", "ANTLR4", "OLLIR"],
@@ -56,8 +67,29 @@ document.addEventListener("DOMContentLoaded", () => {
         {
             title: "Fallbound",
             tag: "2D Platformer · Java",
-            tech: ["Java", "Design Patterns", "2D Platformer"],
-            description: "We wanted a simple, fun game with clean, well-written code. To achieve this, we explored Java design patterns to ensure the code is clear and effective. We designed a 2D platformer where the player falls through platforms, shooting enemies and trying to survive as long as possible. For this, the player movement must be refined to feel smooth and responsive. Your objective is to survive as long as possible.",
+            tech: ["Java", "MVC Architecture", "Game Development"],
+            description: "A 2D platformer where the player falls through platforms, shooting enemies and trying to survive as long as possible. Your objective is to survive as long as possible.",
+            image: "components/misc/Phones.png",
+            links: [
+                { label: "GitHub", href: "#", kind: "external" }
+            ]
+        },
+        {
+            title: "mp3wrapped (IN PROGRESS)",
+            tag: "Music Data Visualization",
+            tech: ["Java", "SQLite", "Cross-Platform App Development"],
+            description: "A personalized app developed for my Innioasis Y1 mp3 player, that allows users to visualize their music listening habits and statistics in a fun and interactive way.",
+            image: "components/misc/Phones.png",
+            links: [
+                { label: "GitHub", href: "#", kind: "external" },
+                { label: "Demo Video", href: "#", kind: "external"}
+            ]
+        },
+        {
+            title: "who? (IN PROGRESS)",
+            tag: "Social Media Analysis",
+            tech: ["Python", "Meta API Integration", "Data Analysis"],
+            description: "A Python-based tool that analyzes instagram data to provide insights into who interacts more with your page, who unfollows your account and who views your content the most.",
             image: "components/misc/Phones.png",
             links: [
                 { label: "GitHub", href: "#", kind: "external" }
