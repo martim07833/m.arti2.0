@@ -1,6 +1,17 @@
 document.addEventListener("DOMContentLoaded", () => {
     const projects = [
         {
+            title: "Portfolio Website",
+            tag: "Web Development",
+            tech: ["HTML", "CSS", "JavaScript"],
+            description: "This very portfolio website, built from scratch!",
+            image: "components/misc/Phones.png",
+            links: [
+                { label: "Live Site", href: "#", kind: "external" },
+                { label: "GitHub", href: "#", kind: "external" }
+            ]
+        },
+        {
             title: "Eventual",
             tag: "Full-Stack Web",
             tech: ["Laravel", "Docker", "PostgreSQL"],
@@ -40,17 +51,6 @@ document.addEventListener("DOMContentLoaded", () => {
             links: [
                 { label: "Scientific Poster", href: "#", kind: "external" },
                 { label: "GitLab", href: "#", kind: "external" }
-            ]
-        },
-        {
-            title: "Portfolio Website",
-            tag: "Web Development",
-            tech: ["HTML", "CSS", "JavaScript"],
-            description: "This very portfolio website, built from scratch!",
-            image: "components/misc/Phones.png",
-            links: [
-                { label: "Live Site", href: "#", kind: "external" },
-                { label: "GitHub", href: "#", kind: "external" }
             ]
         },
         {
