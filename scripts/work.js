@@ -69,8 +69,7 @@ document.addEventListener("DOMContentLoaded", () => {
             description: "A personalized app developed for my Innioasis Y1 mp3 player, that allows users to visualize their music listening habits and statistics in a fun and interactive way.",
             image: "components/misc/Phones.png",
             links: [
-                { label: "GitHub", href: "#", kind: "external" },
-                { label: "Demo Video", href: "#", kind: "external"}
+                { label: "GitHub", href: "https://github.com/martim07833/mp3wrapped", kind: "external" }
             ]
         },
         {
@@ -80,7 +79,7 @@ document.addEventListener("DOMContentLoaded", () => {
             description: "A Python-based tool that analyzes instagram data to provide insights into who interacts more with your page, who unfollows your account and who views your content the most.",
             image: "components/misc/Phones.png",
             links: [
-                { label: "GitHub", href: "#", kind: "external" }
+                { label: "GitHub", href: "https://github.com/martim07833/who-", kind: "external" }
             ]
         }
     ];
