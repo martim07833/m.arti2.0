@@ -49,7 +49,7 @@ document.addEventListener("DOMContentLoaded", () => {
             description: "A procedural multi-tiered digital twin framework built in NVIDIA Omniverse Kit SDK simulating maritime oil spill spread patterns.",
             image: "components/misc/Phones.png",
             links: [
-                { label: "Poster", href: "#", kind: "external" }
+                { label: "Poster", href: "components/poster.pdf", kind: "external" }
             ]
         },
         {
