@@ -39,7 +39,7 @@ document.addEventListener("DOMContentLoaded", () => {
             description: "End-to-end UI/UX design and a functioning interactive prototype built in Figma for the CheckCash app.",
             image: "components/misc/Phones.png",
             links: [
-                { label: "Figma Prototype", href: "#", kind: "external" }
+                { label: "Figma Prototype", href: "https://www.figma.com/proto/oidKCylfb4HKYWiiZmzdUr/Prototypes?node-id=110-297&p=f&t=FRVRUiEs33g0CFS7-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=110%3A297&show-proto-sidebar=1", kind: "external" }
             ]
         },
         {
