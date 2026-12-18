@@ -8,7 +8,7 @@ document.addEventListener("DOMContentLoaded", () => {
             image: "components/misc/Phones.png",
             links: [
                 { label: "Live Site", href: "#", kind: "external" },
-                { label: "GitHub", href: "#", kind: "external" }
+                { label: "GitHub", href: "https://github.com/martim07833/m.arti2.0", kind: "external" }
             ]
         },
         {
@@ -49,18 +49,7 @@ document.addEventListener("DOMContentLoaded", () => {
             description: "A procedural multi-tiered digital twin framework built in NVIDIA Omniverse Kit SDK simulating maritime oil spill spread patterns.",
             image: "components/misc/Phones.png",
             links: [
-                { label: "Scientific Poster", href: "#", kind: "external" },
-                { label: "GitLab", href: "#", kind: "external" }
-            ]
-        },
-        {
-            title: "Compiler Toolchain",
-            tag: "Systems & Compilers",
-            tech: ["Java", "ANTLR4", "OLLIR"],
-            description: "A multi-stage language compiler utilizing ANTLR, performing semantic analysis and emitting optimized OLLIR code.",
-            image: "components/misc/Phones.png",
-            links: [
-                { label: "GitLab", href: "#", kind: "external" }
+                { label: "Poster", href: "#", kind: "external" }
             ]
         },
         {
