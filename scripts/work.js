@@ -28,8 +28,8 @@ document.addEventListener("DOMContentLoaded", () => {
             description: "An interactive 3D WebCGF scene featuring custom shaders and procedural elements built for Computer Graphics coursework.",
             image: "components/misc/Phones.png",
             links: [
-                { label: "Demo Video", href: "#", kind: "external" },
-                { label: "GitLab", href: "#", kind: "external" }
+                { label: "Demo Video", href: "https://youtu.be/xzOGLYcCF2w", kind: "external" },
+                { label: "GitLab", href: "https://gitlab.up.pt/meic-cg/cg-2025-2026/t04/cg-t04-g02", kind: "external" }
             ]
         },
         {
