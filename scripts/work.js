@@ -67,7 +67,7 @@ document.addEventListener("DOMContentLoaded", () => {
             tag: "Music Data Visualization",
             tech: ["Java", "SQLite", "Cross-Platform App Development"],
             description: "A personalized app developed for my Innioasis Y1 mp3 player, that allows users to visualize their music listening habits and statistics in a fun and interactive way.",
-            image: "components/misc/Phones.png",
+            image: "components/misc/wip.png",
             links: [
                 { label: "GitHub", href: "https://github.com/martim07833/mp3wrapped", kind: "external" }
             ]
@@ -77,7 +77,7 @@ document.addEventListener("DOMContentLoaded", () => {
             tag: "Social Media Analysis",
             tech: ["C++", "Meta API Integration", "Data Analysis"],
             description: "A Python-based tool that analyzes instagram data to provide insights into who interacts more with your page, who unfollows your account and who views your content the most.",
-            image: "components/misc/Phones.png",
+            image: "components/misc/wip.png",
             links: [
                 { label: "GitHub", href: "https://github.com/martim07833/who-", kind: "external" }
             ]
