@@ -5,7 +5,7 @@ document.addEventListener("DOMContentLoaded", () => {
             tag: "Web Development",
             tech: ["HTML", "CSS", "JavaScript"],
             description: "This very portfolio website, built from scratch!",
-            image: "components/misc/Phones.png",
+            image: "components/misc/marti.png",
             links: [
                 { label: "Live Site", href: "#", kind: "external" },
                 { label: "GitHub", href: "https://github.com/martim07833/m.arti2.0", kind: "external" }
@@ -16,7 +16,7 @@ document.addEventListener("DOMContentLoaded", () => {
             tag: "Full-Stack Web",
             tech: ["Laravel", "Docker", "PostgreSQL"],
             description: "An interactive transactional ticketing web platform built for databases and web applications laboratory coursework.",
-            image: "components/misc/Phones.png",
+            image: "components/misc/eventual.png",
             links: [
                 { label: "Demo Video", href: "https://youtu.be/evm4ppg4Q6U", kind: "external" }
             ]
@@ -26,7 +26,7 @@ document.addEventListener("DOMContentLoaded", () => {
             tag: "Graphics & Shaders",
             tech: ["WebCGF", "GLSL Shaders", "3D Scene"],
             description: "An interactive 3D WebCGF scene featuring custom shaders and procedural elements built for Computer Graphics coursework.",
-            image: "components/misc/Phones.png",
+            image: "components/misc/cgra.jpeg",
             links: [
                 { label: "Demo Video", href: "https://youtu.be/xzOGLYcCF2w", kind: "external" },
                 { label: "GitLab", href: "https://gitlab.up.pt/meic-cg/cg-2025-2026/t04/cg-t04-g02", kind: "external" }
@@ -47,7 +47,7 @@ document.addEventListener("DOMContentLoaded", () => {
             tag: "3D Simulation",
             tech: ["Omniverse", "OpenUSD", "Python"],
             description: "A procedural multi-tiered digital twin framework built in NVIDIA Omniverse Kit SDK simulating maritime oil spill spread patterns.",
-            image: "components/misc/Phones.png",
+            image: "components/misc/nvidia.jpeg",
             links: [
                 { label: "Poster", href: "components/poster.pdf", kind: "external" }
             ]
@@ -57,7 +57,7 @@ document.addEventListener("DOMContentLoaded", () => {
             tag: "2D Platformer · Java",
             tech: ["Java", "MVC Architecture", "Game Development"],
             description: "A 2D platformer where the player falls through platforms, shooting enemies and trying to survive as long as possible. Your objective is to survive as long as possible.",
-            image: "components/misc/Phones.png",
+            image: "components/misc/fallbound.png",
             links: [
                 { label: "GitHub", href: "https://github.com/FEUP-LDTS-2024/project-t06g03", kind: "external" }
             ]
