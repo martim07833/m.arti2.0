@@ -75,7 +75,7 @@ document.addEventListener("DOMContentLoaded", () => {
         {
             title: "who? (IN PROGRESS)",
             tag: "Social Media Analysis",
-            tech: ["Python", "Meta API Integration", "Data Analysis"],
+            tech: ["C++", "Meta API Integration", "Data Analysis"],
             description: "A Python-based tool that analyzes instagram data to provide insights into who interacts more with your page, who unfollows your account and who views your content the most.",
             image: "components/misc/Phones.png",
             links: [
