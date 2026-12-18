@@ -126,7 +126,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
     projects.forEach((project, index) => {
         const item = document.createElement("article");
-        item.className = "work-item";
+        const slug = project.title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+        item.className = `work-item work-item--${slug}`;
         item.style.transitionDelay = `${index * 80}ms`;
 
         const buttonsMarkup = (project.links || [])
