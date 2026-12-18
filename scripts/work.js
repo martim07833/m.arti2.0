@@ -59,7 +59,7 @@ document.addEventListener("DOMContentLoaded", () => {
             description: "A 2D platformer where the player falls through platforms, shooting enemies and trying to survive as long as possible. Your objective is to survive as long as possible.",
             image: "components/misc/Phones.png",
             links: [
-                { label: "GitHub", href: "#", kind: "external" }
+                { label: "GitHub", href: "https://github.com/FEUP-LDTS-2024/project-t06g03", kind: "external" }
             ]
         },
         {
